@@ -1,5 +1,8 @@
 # TODO App — BLoC + Isar
 
+> [!NOTE]
+> This is a finished tutorial project, archived and no longer maintained. You're free to use the code.
+
 > A TODO app built with clean architecture, BLoC/Cubit state management, and Isar local database for offline-first persistence.
 
 ![Screenshot](https://github.com/user-attachments/assets/61093f87-67d9-455a-9e6a-21485831d609)
